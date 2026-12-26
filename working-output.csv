@@ -1,0 +1,25 @@
+case_id,voltage_v,resistance_ohm,tolerance_pct,load_ohm,validation_status,validation_notes,total_resistance_ohm,current_ma,v_load_v,power_mw
+CASE-0001,4,476,2,783,VALID,All requirements satisfied,1259.00,3.177,2.488,12.708
+CASE-0002,11,975,4,295,VALID,All requirements satisfied,1270.00,8.661,2.555,95.276
+CASE-0003,4,714,5,853,VALID,All requirements satisfied,1567.00,2.553,2.177,10.211
+CASE-0004,6,307,5,914,VALID,All requirements satisfied,1221.00,4.914,4.491,29.484
+CASE-0005,8,514,3,303,VALID,All requirements satisfied,817.00,9.792,2.967,78.335
+CASE-0006,8,102,4,545,VALID,All requirements satisfied,647.00,12.365,6.739,98.918
+CASE-0007,9,941,5,802,VALID,All requirements satisfied,1743.00,5.164,4.141,46.472
+CASE-0008,6,927,5,109,VALID,All requirements satisfied,1036.00,5.792,0.631,34.749
+CASE-0009,5,809,4,311,VALID,All requirements satisfied,1120.00,4.464,1.388,22.321
+CASE-0010,6,722,2,575,VALID,All requirements satisfied,1297.00,4.626,2.660,27.756
+CASE-0011,6,987,4,465,VALID,All requirements satisfied,1452.00,4.132,1.921,24.793
+CASE-0012,8,152,3,159,VALID,All requirements satisfied,311.00,25.723,4.090,205.788
+CASE-0013,7,357,3,510,VALID,All requirements satisfied,867.00,8.074,4.118,56.517
+CASE-0014,6,967,5,586,VALID,All requirements satisfied,1553.00,3.863,2.264,23.181
+CASE-0015,3,214,5,469,VALID,All requirements satisfied,683.00,4.392,2.060,13.177
+CASE-0016,4,319,3,155,VALID,All requirements satisfied,474.00,8.439,1.308,33.755
+CASE-0017,6,399,3,156,VALID,All requirements satisfied,555.00,10.811,1.686,64.865
+CASE-0018,5,904,1,477,VALID,All requirements satisfied,1381.00,3.621,1.727,18.103
+CASE-0019,9,343,2,844,VALID,All requirements satisfied,1187.00,7.582,6.399,68.239
+CASE-0020,7,936,2,149,VALID,All requirements satisfied,1085.00,6.452,0.961,45.161
+CASE-0021,4,125,5,611,VALID,All requirements satisfied,736.00,5.435,3.321,21.739
+CASE-0022,11,532,5,880,VALID,All requirements satisfied,1412.00,7.790,6.856,85.694
+CASE-0023,12,437,4,469,VALID,All requirements satisfied,906.00,13.245,6.212,158.940
+CASE-0024,11,714,5,378,VALID,All requirements satisfied,1092.00,10.073,3.808,110.806
